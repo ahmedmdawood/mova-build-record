@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>MOVA: My Build Record</title>
-<meta name="description" content="My own record of building a picture-frame storefront: what I asked for, what broke, what I fixed, what I never tested. 21 Nov to 4 Dec 2026.">
+<meta name="description" content="My own record of building a picture-frame storefront: what I asked for, what broke, what I fixed, what I never tested. 21 Nov to 5 Dec 2026.">
 <meta name="theme-color" content="#0a0713">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="article">
 <meta property="og:title" content="MOVA: My Build Record">
-<meta property="og:description" content="Fourteen days of my own storefront build, in the order it happened: the asks, the defects, the fixes, and what was never run.">
+<meta property="og:description" content="Fifteen days of my own storefront build, in the order it happened: the asks, the defects, the fixes, and what was never run.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0713'/%3E%3Cpath d='M14 46V18l18 16 18-16v28' fill='none' stroke='%237c5cff' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -23,7 +23,7 @@
   <a class="brand" href="#top">MOVA <b>/</b> <span class="sub">my build record</span></a>
   <div class="controls">
     <nav class="pips" aria-label="Chapters">
-      <a href="#block-d21" data-pip="d21" title="21 Nov"><span class="sr"></span></a><a href="#block-d2224" data-pip="d2224" title="22 – 24 Nov"><span class="sr"></span></a><a href="#block-d2526" data-pip="d2526" title="25 – 26 Nov"><span class="sr"></span></a><a href="#block-d27" data-pip="d27" title="27 Nov"><span class="sr"></span></a><a href="#block-d28" data-pip="d28" title="28 Nov"><span class="sr"></span></a><a href="#block-d29" data-pip="d29" title="29 Nov"><span class="sr"></span></a><a href="#block-d30" data-pip="d30" title="30 Nov"><span class="sr"></span></a><a href="#block-d0102" data-pip="d0102" title="1 – 2 Dec"><span class="sr"></span></a><a href="#block-d0304" data-pip="d0304" title="3 – 4 Dec"><span class="sr"></span></a>
+      <a href="#block-d21" data-pip="d21" title="21 Nov"><span class="sr"></span></a><a href="#block-d2224" data-pip="d2224" title="22 – 24 Nov"><span class="sr"></span></a><a href="#block-d2526" data-pip="d2526" title="25 – 26 Nov"><span class="sr"></span></a><a href="#block-d27" data-pip="d27" title="27 Nov"><span class="sr"></span></a><a href="#block-d28" data-pip="d28" title="28 Nov"><span class="sr"></span></a><a href="#block-d29" data-pip="d29" title="29 Nov"><span class="sr"></span></a><a href="#block-d30" data-pip="d30" title="30 Nov"><span class="sr"></span></a><a href="#block-d0102" data-pip="d0102" title="1 – 2 Dec"><span class="sr"></span></a><a href="#block-d0304" data-pip="d0304" title="3 – 4 Dec"><span class="sr"></span></a><a href="#block-d05" data-pip="d05" title="5 Dec"><span class="sr"></span></a>
     </nav>
     <button class="langbtn" id="langbtn" type="button" aria-label="Switch language">العربية</button>
   </div>
@@ -34,15 +34,15 @@
     <p class="kicker"><span class="en ">My own record of a storefront I built</span><span class="ar " lang="ar">سجلي أنا لبناء متجر</span></p>
     <h1><span class="fill">MOVA</span><span class="out">BUILD RECORD</span></h1>
     <div class="hero-grid">
-      <p class="hero-intro"><span class="en ">Fourteen days of my work on a picture-frame store: a free-tier storefront, an admin dashboard, an operations app, and the publishing pipeline that carries them. This is my chronology, my defects, my security work and my open questions, kept from the build reports and the repository history.</span><span class="ar " lang="ar">أربعتاشر يوم من شغلي على متجر براويز: واجهة على الباقة المجانية، ولوحة تحكم، وتطبيق تشغيل، وخط نشر بيوصّلهم. ده تسلسلي الزمني، وعيوبي، وشغل الأمان بتاعي، والأسئلة اللي لسه مفتوحة عندي، محفوظ من تقارير البناء ومن تاريخ الريبو.</span></p>
+      <p class="hero-intro"><span class="en ">Fifteen days of my work on a picture-frame store: a free-tier storefront, an admin dashboard, an operations app, and the publishing pipeline that carries them. This is my chronology, my defects, my security work and my open questions, kept from the build reports and the repository history.</span><span class="ar " lang="ar">خمستاشر يوم من شغلي على متجر براويز: واجهة على الباقة المجانية، ولوحة تحكم، وتطبيق تشغيل، وخط نشر بيوصّلهم. ده تسلسلي الزمني، وعيوبي، وشغل الأمان بتاعي، والأسئلة اللي لسه مفتوحة عندي، محفوظ من تقارير البناء ومن تاريخ الريبو.</span></p>
       <div class="figures">
-        <div class="fig"><span class="n">14</span><span class="l">days<span class="ar" lang="ar"> / يوم</span></span></div>
-        <div class="fig"><span class="n">9</span><span class="l">chapters<span class="ar" lang="ar"> / فصل</span></span></div>
-        <div class="fig"><span class="n">25</span><span class="l">my changes<span class="ar" lang="ar"> / تغييراتي</span></span></div>
-        <div class="fig"><span class="n">12</span><span class="l">findings<span class="ar" lang="ar"> / ملاحظة</span></span></div>
+        <div class="fig"><span class="n">15</span><span class="l">days<span class="ar" lang="ar"> / يوم</span></span></div>
+        <div class="fig"><span class="n">10</span><span class="l">chapters<span class="ar" lang="ar"> / فصل</span></span></div>
+        <div class="fig"><span class="n">30</span><span class="l">my changes<span class="ar" lang="ar"> / تغييراتي</span></span></div>
+        <div class="fig"><span class="n">15</span><span class="l">findings<span class="ar" lang="ar"> / ملاحظة</span></span></div>
       </div>
     </div>
-    <div class="side" aria-hidden="true">21.11 — 04.12.2026</div>
+    <div class="side" aria-hidden="true">21.11 — 05.12.2026</div>
     <a class="scrollcue" href="#record"><i></i><span class="en ">Start at the beginning</span><span class="ar " lang="ar">ابدأ من الأول</span></a>
   </section>
 
@@ -53,14 +53,14 @@
           <div class="secnum">01 <span class="ar" lang="ar">/ السجل</span></div>
           <h2><span class="en ">The record</span><span class="ar " lang="ar">السجل</span></h2>
         </div>
-        <p><span class="en ">Nine chapters, in the order they happened. Each one starts with what I asked for, then what came up and what I did about it. Every entry is tagged by what it is, and every request carries its own status.</span><span class="ar " lang="ar">تسع فصول، بترتيب ما حصلت. كل فصل بيبدأ باللي طلبته، وبعده اللي ظهر واللي عملته فيه. كل بند متوسّم بنوعه، وكل طلب شايل حالته.</span></p>
+        <p><span class="en ">Ten chapters, in the order they happened. Each one starts with what I asked for, then what came up and what I did about it. Every entry is tagged by what it is, and every request carries its own status.</span><span class="ar " lang="ar">عشر فصول، بترتيب ما حصلت. كل فصل بيبدأ باللي طلبته، وبعده اللي ظهر واللي عملته فيه. كل بند متوسّم بنوعه، وكل طلب شايل حالته.</span></p>
       </div>
       <div class="filters" role="group" aria-label="Filter by kind"><button class="chip" type="button" data-filter="defect" aria-pressed="false"><span class="en">Defect</span><span class="ar" lang="ar">عيب</span></button><button class="chip" type="button" data-filter="fix" aria-pressed="false"><span class="en">Fix</span><span class="ar" lang="ar">إصلاح</span></button><button class="chip" type="button" data-filter="discovery" aria-pressed="false"><span class="en">Discovery</span><span class="ar" lang="ar">اكتشاف</span></button><button class="chip" type="button" data-filter="risk" aria-pressed="false"><span class="en">Risk</span><span class="ar" lang="ar">خطر</span></button><button class="chip" type="button" data-filter="verified" aria-pressed="false"><span class="en">Verified</span><span class="ar" lang="ar">متحقق</span></button><button class="chip" type="button" data-filter="notrun" aria-pressed="false"><span class="en">Not run</span><span class="ar" lang="ar">ما اتعملش</span></button><button class="chip" type="button" data-filter="feature" aria-pressed="false"><span class="en">Feature</span><span class="ar" lang="ar">ميزة</span></button><button class="chip" type="button" data-filter="decision" aria-pressed="false"><span class="en">Decision</span><span class="ar" lang="ar">قرار</span></button>
         <button class="chip" type="button" data-filter="all" aria-pressed="true"><span class="en">All</span><span class="ar" lang="ar">الكل</span></button>
       </div>
       <div class="filters" role="group" aria-label="Filter requests by status"><button class="chip" type="button" data-req-filter="all" aria-pressed="true"><span class="en">All</span><span class="ar" lang="ar">الكل</span></button><button class="chip" type="button" data-req-filter="ok" aria-pressed="false"><span class="en">Verified</span><span class="ar" lang="ar">متحقق</span></button><button class="chip" type="button" data-req-filter="part" aria-pressed="false"><span class="en">Shipped, unchecked</span><span class="ar" lang="ar">اتنفّذ، مش متحقق</span></button><button class="chip" type="button" data-req-filter="unk" aria-pressed="false"><span class="en">Record unclear</span><span class="ar" lang="ar">السجل مش واضح</span></button><button class="chip" type="button" data-req-filter="plan" aria-pressed="false"><span class="en">In the plan</span><span class="ar" lang="ar">في الخطة</span></button></div>
       <div class="tl">
-        <nav class="tl-rail" aria-label="Chapters"><a href="#block-d21" data-rail="d21"><span class="n">01</span><span class="en ">21 Nov</span><span class="ar " lang="ar">٢١ نوفمبر</span></a><a href="#block-d2224" data-rail="d2224"><span class="n">02</span><span class="en ">22 – 24 Nov</span><span class="ar " lang="ar">٢٢ – ٢٤ نوفمبر</span></a><a href="#block-d2526" data-rail="d2526"><span class="n">03</span><span class="en ">25 – 26 Nov</span><span class="ar " lang="ar">٢٥ – ٢٦ نوفمبر</span></a><a href="#block-d27" data-rail="d27"><span class="n">04</span><span class="en ">27 Nov</span><span class="ar " lang="ar">٢٧ نوفمبر</span></a><a href="#block-d28" data-rail="d28"><span class="n">05</span><span class="en ">28 Nov</span><span class="ar " lang="ar">٢٨ نوفمبر</span></a><a href="#block-d29" data-rail="d29"><span class="n">06</span><span class="en ">29 Nov</span><span class="ar " lang="ar">٢٩ نوفمبر</span></a><a href="#block-d30" data-rail="d30"><span class="n">07</span><span class="en ">30 Nov</span><span class="ar " lang="ar">٣٠ نوفمبر</span></a><a href="#block-d0102" data-rail="d0102"><span class="n">08</span><span class="en ">1 – 2 Dec</span><span class="ar " lang="ar">١ – ٢ ديسمبر</span></a><a href="#block-d0304" data-rail="d0304"><span class="n">09</span><span class="en ">3 – 4 Dec</span><span class="ar " lang="ar">٣ – ٤ ديسمبر</span></a></nav>
+        <nav class="tl-rail" aria-label="Chapters"><a href="#block-d21" data-rail="d21"><span class="n">01</span><span class="en ">21 Nov</span><span class="ar " lang="ar">٢١ نوفمبر</span></a><a href="#block-d2224" data-rail="d2224"><span class="n">02</span><span class="en ">22 – 24 Nov</span><span class="ar " lang="ar">٢٢ – ٢٤ نوفمبر</span></a><a href="#block-d2526" data-rail="d2526"><span class="n">03</span><span class="en ">25 – 26 Nov</span><span class="ar " lang="ar">٢٥ – ٢٦ نوفمبر</span></a><a href="#block-d27" data-rail="d27"><span class="n">04</span><span class="en ">27 Nov</span><span class="ar " lang="ar">٢٧ نوفمبر</span></a><a href="#block-d28" data-rail="d28"><span class="n">05</span><span class="en ">28 Nov</span><span class="ar " lang="ar">٢٨ نوفمبر</span></a><a href="#block-d29" data-rail="d29"><span class="n">06</span><span class="en ">29 Nov</span><span class="ar " lang="ar">٢٩ نوفمبر</span></a><a href="#block-d30" data-rail="d30"><span class="n">07</span><span class="en ">30 Nov</span><span class="ar " lang="ar">٣٠ نوفمبر</span></a><a href="#block-d0102" data-rail="d0102"><span class="n">08</span><span class="en ">1 – 2 Dec</span><span class="ar " lang="ar">١ – ٢ ديسمبر</span></a><a href="#block-d0304" data-rail="d0304"><span class="n">09</span><span class="en ">3 – 4 Dec</span><span class="ar " lang="ar">٣ – ٤ ديسمبر</span></a><a href="#block-d05" data-rail="d05"><span class="n">10</span><span class="en ">5 Dec</span><span class="ar " lang="ar">٥ ديسمبر</span></a></nav>
         <div class="phases">
   <article class="phase" id="block-d21" data-phase="d21">
     <div class="phase-head">
@@ -633,6 +633,153 @@
         <span class="kind"><span class="en">Risk</span><span class="ar" lang="ar">خطر</span></span>
         <h4><span class="en ">A git boundary crossed during a rehearsal</span><span class="ar " lang="ar">حدّ اتعدّى في جيت أثناء تجربة</span></h4>
         <p><span class="en ">While rehearsing a four-commit split, experimental commits were created on the working branch, then reset away and cleaned, which went past the authorization the task had. The work was recovered, the state was verified independently and read-only, and two traces of the incident were deliberately left in the repository metadata instead of being scrubbed. Remote state could not be verified without contacting the remote.</span><span class="ar " lang="ar">أثناء تجربة تقسيم أربع كوميتات، اتعملت كوميتات تجريبية على فرع الشغل، وبعدها اترجعت واتنضفت، وده عدّى الصلاحية اللي كانت للمهمة. الشغل رجع، والحالة اتأكدت بشكل مستقل وقراءة فقط، وأثرين للحادثة اتسابوا بقصد في ميتاداتا الريبو بدل ما يتمسحوا. حالة الريموت ما قدرتش أتأكد منها من غير اتصال بالريموت.</span></p>
+      </div>
+      <div class="entry" data-kind="verified">
+        <span class="kind"><span class="en">Verified</span><span class="ar" lang="ar">متحقق</span></span>
+        <h4><span class="en ">Merged, not released</span><span class="ar " lang="ar">مندمج، مش منشور</span></h4>
+        <p><span class="en ">The hardening branch was fast-forward merged to the main branch, and the publish workflow no longer deploys on push. Nothing reaches production until someone runs the deployment by hand.</span><span class="ar " lang="ar">فرع التقوية اندمج fast-forward على الفرع الرئيسي، وworkflow النشر مابقاش ينشر مع أي push. مفيش حاجة بتوصل للإنتاج لحد ما حد يشغّل النشر بإيده.</span></p>
+      </div>
+      <div class="entry" data-kind="notrun">
+        <span class="kind"><span class="en">Not run</span><span class="ar" lang="ar">ما اتعملش</span></span>
+        <h4><span class="en ">The four production unknowns</span><span class="ar " lang="ar">المجهول الأربعة في الإنتاج</span></h4>
+        <p><span class="en ">No production deployment, no production rollback, no backup restore drill, and no test of the service worker against a real catalogue. I write each one down as not run rather than assume it works.</span><span class="ar " lang="ar">مفيش نشر إنتاج، ولا رجوع إنتاجي متجرب، ولا تجربة استرجاع نسخة، ولا اختبار للـservice worker مع كتالوج حقيقي. بكتب كل واحدة كـ«ما اتجربتش» بدل ما أفترض إنها شغالة.</span></p>
+      </div>
+      <div class="entry" data-kind="decision">
+        <span class="kind"><span class="en">Decision</span><span class="ar" lang="ar">قرار</span></span>
+        <h4><span class="en ">Waiting on me</span><span class="ar " lang="ar">مستني قرار مني</span></h4>
+        <p><span class="en ">A GitHub plan check before environments can hold the production secret, a least-privilege token to replace the broad one, the first database migration, enabling coupons on the first production publish, and a restore drill. None of these has been done, and none of them is mine to skip.</span><span class="ar " lang="ar">فحص خطة GitHub قبل ما الـenvironments تقدر تشيل سر الإنتاج، وتوكن بأقل صلاحية بدل الواسع، وأول migration على القاعدة، وتفعيل الكوبونات مع أول نشر إنتاجي، وتجربة استرجاع. ولا واحدة من دول اتعملت، وولا واحدة فيهم هتتعدى.</span></p>
+      </div></div>
+  </article>
+  <article class="phase" id="block-d05" data-phase="d05">
+    <div class="phase-head">
+      <div class="phase-num" aria-hidden="true">10</div>
+      <div class="phase-meta">
+        <div class="phase-date"><span class="en ">5 Dec</span><span class="ar " lang="ar">٥ ديسمبر</span></div>
+        <h3><span class="en ">A full hunt for vulnerabilities in my own store</span><span class="ar " lang="ar">مطاردة كاملة للثغرات في متجري</span></h3>
+        <p class="phase-lede"><span class="en ">I asked for the hunt. What came back, what I sent back for a recount, and what I fixed, all tested locally and none of it deployed.</span><span class="ar " lang="ar">أنا اللي طلبت المطاردة. اللي رجع، واللي رجّعته لإعادة عدّ، واللي صلّحته، كله متختبر محليًا ومفيش حاجة منه اتنشرت.</span></p>
+        <a class="divelink" href="#security"><span class="en">Deep dive: Security register &rarr;</span><span class="ar" lang="ar">تفاصيل: سجل الأمان &larr;</span></a>
+      </div>
+    </div>
+    <div class="entries">
+      <div class="entry" data-kind="decision">
+        <span class="kind"><span class="en">Decision</span><span class="ar" lang="ar">قرار</span></span>
+        <h4><span class="en ">Where this started</span><span class="ar " lang="ar">ده بدأ منين</span></h4>
+        <p><span class="en ">This work started from my own request: I asked for a hunt for vulnerabilities in the store and a full security review.</span><span class="ar " lang="ar">الشغل ده بدأ من طلبي أنا: طلبت دوّر على ثغرات في المتجر ومراجعة أمنية كاملة.</span></p>
+      </div>
+      <details class="finding req" data-reqstatus="ok">
+        <summary>
+          <span class="sev ok"><span class="en">Verified</span><span class="ar" lang="ar">متحقق</span></span>
+          <span>
+            <h4><span class="en ">I asked for a full hunt for vulnerabilities in the store, and a security review of the whole thing.</span><span class="ar " lang="ar">طلبت دوّر على ثغرات في المتجر، ومراجعة أمنية كاملة له.</span></h4>
+            <span class="cat"><span class="en ">5 Dec</span><span class="ar " lang="ar">٥ ديسمبر</span></span>
+          </span>
+        </summary>
+        <div class="body">
+          <dl class="row"><dt>What I changed<span class="ar" lang="ar"> / اللي غيّرته</span></dt><dd><span class="en ">A review ran over the store and produced a classified list of twenty security and resilience items.</span><span class="ar " lang="ar">اتعملت مراجعة على المتجر وطلعت قايمة مصنّفة من عشرين بند أمان ومرونة.</span></dd></dl>
+          <dl class="row"><dt>Verification<span class="ar" lang="ar"> / التحقق</span></dt><dd><span class="en ">The list and its written classification exist. The first version did not reconcile, which is the next request.</span><span class="ar " lang="ar">القايمة وتصنيفها المكتوب موجودين. النسخة الأولى ما كانتش متوازنة، وده الطلب اللي بعده.</span></dd></dl>
+        </div>
+      </details>
+      <div class="entry" data-kind="defect">
+        <span class="kind"><span class="en">Defect</span><span class="ar" lang="ar">عيب</span></span>
+        <h4><span class="en ">A first count that did not add up</span><span class="ar " lang="ar">عدّ أول ما كانش بيجمع</span></h4>
+        <p><span class="en ">The first pass classified twenty items, but the totals did not reconcile with the items themselves. I caught that, and the pass was not good enough to keep.</span><span class="ar " lang="ar">أول مرور صنّف عشرين بند، لكن المجاميع ما كانتش بتطابق البنود نفسها. أنا اللي لاحظت، والمرور ده ما كانش يصلح يتحفظ.</span></p>
+      </div>
+      <details class="finding req" data-reqstatus="ok">
+        <summary>
+          <span class="sev ok"><span class="en">Verified</span><span class="ar" lang="ar">متحقق</span></span>
+          <span>
+            <h4><span class="en ">I asked for one classification with no overlap and no double counting, after I saw the totals did not match the items.</span><span class="ar " lang="ar">طلبت تصنيف واحد من غير تداخل ومن غير عدّ مزدوج، بعد ما شفت إن المجاميع مش بتطابق البنود.</span></h4>
+            <span class="cat"><span class="en ">5 Dec</span><span class="ar " lang="ar">٥ ديسمبر</span></span>
+          </span>
+        </summary>
+        <div class="body">
+          <dl class="row"><dt>What I changed<span class="ar" lang="ar"> / اللي غيّرته</span></dt><dd><span class="en ">The twenty items were classified again under one strict rule: nothing counts as passing without measured or read evidence.</span><span class="ar " lang="ar">العشرين بند اتصنفوا تاني بقاعدة واحدة صارمة: مفيش حاجة تتحسب ناجحة من غير دليل مقاس أو مقروء.</span></dd></dl>
+          <dl class="row"><dt>Verification<span class="ar" lang="ar"> / التحقق</span></dt><dd><span class="en ">The new totals add up to twenty: nine pass, three fail, four partial, two could not be verified, two not applicable.</span><span class="ar " lang="ar">المجاميع الجديدة بتساوي عشرين: تسعة نجحوا، تلاتة فشلوا، أربعة جزئيين، اتنين ما اتأكدوش، واتنين مش منطبقين.</span></dd></dl>
+        </div>
+      </details>
+      <div class="entry" data-kind="verified">
+        <span class="kind"><span class="en">Verified</span><span class="ar" lang="ar">متحقق</span></span>
+        <h4><span class="en ">Redone with a strict rule</span><span class="ar " lang="ar">اتعمل تاني بقاعدة صارمة</span></h4>
+        <p><span class="en ">The rule: nothing is a pass without measured or read evidence. Result: nine pass, three fail, four partial, two could not be verified, two not applicable.</span><span class="ar " lang="ar">القاعدة: مفيش حاجة ناجحة من غير دليل مقاس أو مقروء. النتيجة: تسعة نجحوا، تلاتة فشلوا، أربعة جزئيين، اتنين ما اتأكدوش، واتنين مش منطبقين.</span></p>
+      </div>
+      <details class="finding req" data-reqstatus="ok">
+        <summary>
+          <span class="sev ok"><span class="en">Verified</span><span class="ar" lang="ar">متحقق</span></span>
+          <span>
+            <h4><span class="en ">I asked for the five weakest points to be investigated properly, a priority table ordered by real risk instead of list order, and no fixes yet.</span><span class="ar " lang="ar">طلبت أخمس أضعف نقط تتبحث صح، وجدول أولويات مرتب بالخطر الحقيقي مش بترتيب القايمة، ومفيش إصلاح لسه.</span></h4>
+            <span class="cat"><span class="en ">5 Dec</span><span class="ar " lang="ar">٥ ديسمبر</span></span>
+          </span>
+        </summary>
+        <div class="body">
+          <dl class="row"><dt>What I changed<span class="ar" lang="ar"> / اللي غيّرته</span></dt><dd><span class="en ">The five were investigated and written up as a document that was sent to me. Nothing was changed at this stage.</span><span class="ar " lang="ar">الخمسة اتبحثوا واتكتبوا في مستند اتبعتلي. ماتغيّرش أي حاجة في المرحلة دي.</span></dd></dl>
+          <dl class="row"><dt>Verification<span class="ar" lang="ar"> / التحقق</span></dt><dd><span class="en ">The written report exists and went to me. It reports what was found; it did not fix anything.</span><span class="ar " lang="ar">التقرير المكتوب موجود واتبعتلي. بيقول اللي اتلقى، وماصلحش حاجة.</span></dd></dl>
+        </div>
+      </details>
+      <div class="entry" data-kind="discovery">
+        <span class="kind"><span class="en">Discovery</span><span class="ar" lang="ar">اكتشاف</span></span>
+        <h4><span class="en ">What the investigation of the five turned up</span><span class="ar " lang="ar">اللي طلع من بحث الخمسة</span></h4>
+        <p><span class="en ">A route that was no longer used by the front end still wrote to the database on every call, from anyone, with no authentication. A pricing step ran two database queries per cart item, so a full cart meant well over a hundred queries in one request. A backup saved image metadata but not the image bytes, with no checksums and no restore test. These are described here by category only.</span><span class="ar " lang="ar">مسار الواجهة بطّلت تناديه كان لسه بيكتب في القاعدة مع كل نداء، من أي حد، من غير أي تحقق هوية. وخطوة تسعير كانت بتعمل استعلامين لكل صنف في السلة، فسلة كاملة معناها أكتر من مية استعلام في طلب واحد. ونسخة احتياطية كانت بتحفظ ميتاداتا الصور من غير الصور نفسها، ومن غير checksums ومن غير تجربة استرجاع. هنا موصوفين بالفئة بس.</span></p>
+      </div>
+      <details class="finding req" data-reqstatus="ok">
+        <summary>
+          <span class="sev ok"><span class="en">Verified</span><span class="ar" lang="ar">متحقق</span></span>
+          <span>
+            <h4><span class="en ">I approved one work package: fix, test and verify everything locally, and publish nothing.</span><span class="ar " lang="ar">وافقت على حزمة شغل واحدة: أصلّح وأختبر وأتحقق من كل حاجة محليًا، ومانشرش أي حاجة.</span></h4>
+            <span class="cat"><span class="en ">5 Dec</span><span class="ar " lang="ar">٥ ديسمبر</span></span>
+          </span>
+        </summary>
+        <div class="body">
+          <dl class="row"><dt>What I changed<span class="ar" lang="ar"> / اللي غيّرته</span></dt><dd><span class="en ">The fixes were built and tested on my machine only. Nothing is committed and nothing is deployed.</span><span class="ar " lang="ar">الإصلاحات اتبنت واتختبرت على جهازي بس. مفيش حاجة اتعمللها commit ومفيش حاجة اتنشرت.</span></dd></dl>
+          <dl class="row"><dt>Verification<span class="ar" lang="ar"> / التحقق</span></dt><dd><span class="en ">Verified locally only, with the counts in the ledger. It is not verified in production, because nothing was deployed.</span><span class="ar " lang="ar">متحقق محليًا بس، بالأرقام اللي في السجل. مش متحقق في الإنتاج، لأن مفيش حاجة اتنشرت.</span></dd></dl>
+        </div>
+      </details>
+      <div class="entry" data-kind="fix">
+        <span class="kind"><span class="en">Fix</span><span class="ar" lang="ar">إصلاح</span></span>
+        <h4><span class="en ">The write path made inert</span><span class="ar " lang="ar">مسار الكتابة اتعطّل</span></h4>
+        <p><span class="en ">It now touches the database zero times.</span><span class="ar " lang="ar">بقى بيلمس القاعدة صفر مرة.</span></p>
+      </div>
+      <div class="entry" data-kind="fix">
+        <span class="kind"><span class="en">Fix</span><span class="ar" lang="ar">إصلاح</span></span>
+        <h4><span class="en ">Pricing in five queries</span><span class="ar " lang="ar">التسعير في خمس استعلامات</span></h4>
+        <p><span class="en ">Pricing takes five queries in one batch for any cart size. A differential test over three hundred random carts shows totals, discounts, coupons and stock rules match the old code exactly.</span><span class="ar " lang="ar">التسعير بياخد خمس استعلامات في دفعة واحدة لأي حجم سلة. واختبار مقارنة على تلتمية سلة عشوائية بيثبت إن الإجماليات والخصومات والكوبونات وقواعد المخزون مطابقة للكود القديم بالظبط.</span></p>
+      </div>
+      <div class="entry" data-kind="fix">
+        <span class="kind"><span class="en">Fix</span><span class="ar" lang="ar">إصلاح</span></span>
+        <h4><span class="en ">A backup that can be restored</span><span class="ar " lang="ar">نسخة احتياطية تنفع تتسترجع</span></h4>
+        <p><span class="en ">The backup now carries the image bytes and thumbnails with checksums. I ran a full restore into a fresh local database with nineteen checks, including that one altered byte is caught and that an interrupted restore fails loudly instead of passing. This was a local restore only, not a production one.</span><span class="ar " lang="ar">النسخة بقت بتشيل بايتات الصور والصور المصغرة مع checksums. شغّلت استرجاع كامل في قاعدة محلية جديدة بتسعتاشر فحص، منها إن بايت واحد متغيّر بيتكشف، وإن استرجاع اتقطع بيفشل بصوت عالي بدل ما يعدّي. ده استرجاع محلي بس، مش على الإنتاج.</span></p>
+      </div>
+      <div class="entry" data-kind="feature">
+        <span class="kind"><span class="en">Feature</span><span class="ar" lang="ar">ميزة</span></span>
+        <h4><span class="en ">Two-step verification, and checked uploads</span><span class="ar " lang="ar">التحقق بخطوتين، ورفع صور متفحّص</span></h4>
+        <p><span class="en ">Two-step verification was built end to end, with single-use recovery codes and protection against reuse of a code. Image uploads are now validated by their real content instead of the declared type.</span><span class="ar " lang="ar">التحقق بخطوتين اتبنى من أوله لآخره، بأكواد استرجاع لمرة واحدة وحماية من إعادة استخدام الكود. ورفع الصور بقى بيتفحص بمحتواه الحقيقي بدل النوع المعلن.</span></p>
+      </div>
+      <div class="entry" data-kind="verified">
+        <span class="kind"><span class="en">Verified</span><span class="ar" lang="ar">متحقق</span></span>
+        <h4><span class="en ">A content policy in report-only mode, and a secrets scan</span><span class="ar " lang="ar">سياسة محتوى بوضع التقارير بس، وفحص أسرار</span></h4>
+        <p><span class="en ">A strict content policy was prepared in report-only mode and produced zero violations across seven page types. 176 commits were scanned for leaked secrets and none were found.</span><span class="ar " lang="ar">سياسة محتوى صارمة اتجهزت بوضع التقارير بس، وطلعت صفر مخالفات على سبعة أنواع صفحات. و١٧٦ commit اتفحصوا بحثًا عن أسرار مسرّبة وما اتلقاش ولا واحد.</span></p>
+      </div>
+      <details class="finding req" data-reqstatus="ok">
+        <summary>
+          <span class="sev ok"><span class="en">Verified</span><span class="ar" lang="ar">متحقق</span></span>
+          <span>
+            <h4><span class="en ">I wanted the admin panel itself finished: a link to the two-step page, login labels in Arabic and English, a clearer message for a wrong or used code, and the new tab no longer cut off by the navigation bar.</span><span class="ar " lang="ar">عايز لوحة الأدمن نفسها تخلص: لينك لصفحة الخطوتين، وعناوين الدخول بالعربي والإنجليزي، ورسالة أوضح لما الكود يبقى غلط أو مستخدم، والتاب الجديد ما يتقطعش عند حافة شريط التنقل.</span></h4>
+            <span class="cat"><span class="en ">5 Dec</span><span class="ar " lang="ar">٥ ديسمبر</span></span>
+          </span>
+        </summary>
+        <div class="body">
+          <dl class="row"><dt>What I changed<span class="ar" lang="ar"> / اللي غيّرته</span></dt><dd><span class="en ">All four were done and checked in the browser, in both languages and at two screen sizes.</span><span class="ar " lang="ar">الأربعة اتعملوا واتفحصوا في المتصفح، باللغتين وبمقاسين للشاشة.</span></dd></dl>
+          <dl class="row"><dt>Verification<span class="ar" lang="ar"> / التحقق</span></dt><dd><span class="en ">Ten admin browser checks passed locally. Not deployed.</span><span class="ar " lang="ar">عشر فحوص متصفح للأدمن نجحت محليًا. ما اتنشرتش.</span></dd></dl>
+        </div>
+      </details>
+      <div class="entry" data-kind="fix">
+        <span class="kind"><span class="en">Fix</span><span class="ar" lang="ar">إصلاح</span></span>
+        <h4><span class="en ">The admin panel</span><span class="ar " lang="ar">لوحة الأدمن</span></h4>
+        <p><span class="en ">A link to the two-step page, login labels in Arabic and English, a clearer message when a code is wrong or already used, and a fix for the new tab getting cut off at the edge of the navigation bar.</span><span class="ar " lang="ar">لينك لصفحة الخطوتين، وعناوين الدخول بالعربي والإنجليزي، ورسالة أوضح لما الكود غلط أو مستخدم، وإصلاح التاب الجديد اللي كان بيتقطع عند حافة شريط التنقل.</span></p>
+      </div>
+      <div class="entry" data-kind="risk">
+        <span class="kind"><span class="en">Risk</span><span class="ar" lang="ar">خطر</span></span>
+        <h4><span class="en ">Store still runs the old code</span><span class="ar " lang="ar">المتجر لسه شغال بالكود القديم</span></h4>
+        <p><span class="en ">The store in production is still running the code before these fixes. Nothing is committed or deployed. That is why this page does not describe how any of it could be triggered.</span><span class="ar " lang="ar">المتجر في الإنتاج لسه شغال بالكود اللي قبل الإصلاحات دي. مفيش حاجة اتعمللها commit ولا اتنشرت. ولذلك الصفحة دي مابتوصفش إزاي أي حاجة منهم تتفعّل.</span></p>
       </div></div>
   </article></div>
       </div>
@@ -752,9 +899,9 @@
         <div>
           <div class="secnum">04 <span class="ar" lang="ar">/ سجل الأمان</span></div>
           <h2><span class="en ">Security register</span><span class="ar " lang="ar">سجل الأمان</span></h2>
-          <a class="divelink back" href="#block-d30"><span class="en">From the record: 30 Nov – 4 Dec</span><span class="ar" lang="ar">من السجل: ٣٠ نوفمبر – ٤ ديسمبر</span></a>
+          <a class="divelink back" href="#block-d30"><span class="en">From the record: 30 Nov – 5 Dec</span><span class="ar" lang="ar">من السجل: ٣٠ نوفمبر – ٥ ديسمبر</span></a>
         </div>
-        <p><span class="en ">Twelve findings, three still open. Each one says what it was, why it mattered, what changed, how it was tested, and whether the fix is verified.</span><span class="ar " lang="ar">اتناشر ملاحظة، تلاتة لسه مفتوحة. كل واحدة بتقول كانت إيه، وليه مهمة، وإيه اللي اتغير، وإزاي اتجربت، وهل الإصلاح متحقق.</span></p>
+        <p><span class="en ">Fifteen findings. Three older ones still wait for a check, and the three from 5 December are fixed and tested locally but not deployed. Each one says what it was, why it mattered, what changed, how it was tested, and whether the fix is verified.</span><span class="ar " lang="ar">خمستاشر ملاحظة. تلاتة قديمة لسه مستنية فحص، والتلاتة بتوع ٥ ديسمبر متصلّحين ومتختبرين محليًا بس ما اتنشروش. كل واحدة بتقول كانت إيه، وليه مهمة، وإيه اللي اتغير، وإزاي اتجربت، وهل الإصلاح متحقق.</span></p>
       </div>
       <div class="secnote"><span class="en ">This is my own record, independent of the store. It carries no brand assets, no store links and no customer data. Security findings are described by category and consequence; no payloads, tokens, credentials, private configuration or exploitable endpoint detail is published.</span><span class="ar " lang="ar">ده سجلي أنا، مستقل عن المتجر. مفيش أصول براند ولا لينكات للمتجر ولا بيانات عملاء. نتائج الأمان موصوفة بالفئة والأثر؛ ومفيش أي حِمل هجومي ولا توكنات ولا بيانات اعتماد ولا إعدادات خاصة ولا تفاصيل نقطة قابلة للاستغلال.</span></div>
       <div class="filters" role="group" aria-label="Filter findings by severity"><button class="chip" type="button" data-sev-filter="all" aria-pressed="true"><span class="en">All</span><span class="ar" lang="ar">الكل</span></button><button class="chip" type="button" data-sev-filter="high" aria-pressed="false"><span class="en">High</span><span class="ar" lang="ar">عالي</span></button><button class="chip" type="button" data-sev-filter="med" aria-pressed="false"><span class="en">Medium</span><span class="ar" lang="ar">متوسط</span></button><button class="chip" type="button" data-sev-filter="low" aria-pressed="false"><span class="en">Low</span><span class="ar" lang="ar">منخفض</span></button><button class="chip" type="button" data-sev-filter="info" aria-pressed="false"><span class="en">Info</span><span class="ar" lang="ar">للعلم</span></button></div>
@@ -950,6 +1097,54 @@
       <dl class="row"><dt>The change<span class="ar" lang="ar"> / الإصلاح</dt><dd><span class="en ">Removal is on my list after the merge.</span><span class="ar " lang="ar">الحذف في قائمتي بعد الدمج.</span></dd></dl>
       <dl class="row"><dt>How it was tested<span class="ar" lang="ar"> / الاختبار</span></dt><dd><span class="en ">A search over the code confirmed no live reference to either.</span><span class="ar " lang="ar">بحث في الكود أكّد إن مفيش مرجع حي لأي منهم.</span></dd></dl>
     </div>
+  </details>
+  <details class="finding" data-sev="high">
+    <summary>
+      <span class="sev high"><span class="en">High</span><span class="ar" lang="ar">عالي</span></span>
+      <span>
+        <h4><span class="en ">A route the front end no longer used still wrote to the database on every call, from anyone, with no authentication.</span><span class="ar " lang="ar">مسار الواجهة بطّلت تستخدمه كان لسه بيكتب في القاعدة مع كل نداء، من أي حد، من غير تحقق هوية.</span></h4>
+        <span class="cat"><span class="en ">Unauthenticated write path</span><span class="ar " lang="ar">مسار كتابة من غير تحقق</span></span>
+      </span>
+      <span class="state partial"><span class="en">Partially verified</span><span class="ar" lang="ar">متحقق جزئيًا</span></span>
+    </summary>
+    <div class="body">
+      <dl class="row"><dt>Why it mattered<span class="ar" lang="ar"> / ليه مهم</span></dt><dd><span class="en ">A path nobody uses is easy to forget, and it stays open.</span><span class="ar " lang="ar">المسار اللي مفيش حد بيستخدمه سهل يتنسي، ويفضل مفتوح.</span></dd></dl>
+      <dl class="row"><dt>What it could cost<span class="ar" lang="ar"> / الأثر</span></dt><dd><span class="en ">Unrequested writes to store data from anyone who could reach it.</span><span class="ar " lang="ar">كتابة غير مطلوبة على بيانات المتجر من أي حد يوصله.</span></dd></dl>
+      <dl class="row"><dt>The change<span class="ar" lang="ar"> / الإصلاح</dt><dd><span class="en ">The route was made inert and touches the database zero times.</span><span class="ar " lang="ar">المسار اتعطّل وبقى بيلمس القاعدة صفر مرة.</span></dd></dl>
+      <dl class="row"><dt>How it was tested<span class="ar" lang="ar"> / الاختبار</span></dt><dd><span class="en ">Checked locally. Not deployed, so the live store is still exposed.</span><span class="ar " lang="ar">اتفحص محليًا. ما اتنشرش، فالمتجر الحي لسه مكشوف.</span></dd></dl>
+    </div>
+  </details>
+  <details class="finding" data-sev="med">
+    <summary>
+      <span class="sev med"><span class="en">Medium</span><span class="ar" lang="ar">متوسط</span></span>
+      <span>
+        <h4><span class="en ">Pricing ran two database queries per cart item, so a full cart meant well over a hundred queries in one request.</span><span class="ar " lang="ar">التسعير كان بيعمل استعلامين لكل صنف، فسلة كاملة معناها أكتر من مية استعلام في طلب واحد.</span></h4>
+        <span class="cat"><span class="en ">Resilience of pricing</span><span class="ar " lang="ar">مرونة التسعير</span></span>
+      </span>
+      <span class="state partial"><span class="en">Partially verified</span><span class="ar" lang="ar">متحقق جزئيًا</span></span>
+    </summary>
+    <div class="body">
+      <dl class="row"><dt>Why it mattered<span class="ar" lang="ar"> / ليه مهم</span></dt><dd><span class="en ">The cost of one request grew with the cart and sat on the free tier.</span><span class="ar " lang="ar">تكلفة الطلب الواحد كانت بتكبر مع السلة وهي على الباقة المجانية.</span></dd></dl>
+      <dl class="row"><dt>What it could cost<span class="ar" lang="ar"> / الأثر</span></dt><dd><span class="en ">Heavy load from a single request.</span><span class="ar " lang="ar">حِمل تقيل من طلب واحد.</span></dd></dl>
+      <dl class="row"><dt>The change<span class="ar" lang="ar"> / الإصلاح</dt><dd><span class="en ">Five queries in one batch for any cart size.</span><span class="ar " lang="ar">خمس استعلامات في دفعة واحدة لأي حجم سلة.</span></dd></dl>
+      <dl class="row"><dt>How it was tested<span class="ar" lang="ar"> / الاختبار</span></dt><dd><span class="en ">A differential test over three hundred random carts matched the old code on totals, discounts, coupons and stock rules. Local only.</span><span class="ar " lang="ar">اختبار مقارنة على تلتمية سلة عشوائية طابق الكود القديم في الإجماليات والخصومات والكوبونات والمخزون. محلي بس.</span></dd></dl>
+    </div>
+  </details>
+  <details class="finding" data-sev="high">
+    <summary>
+      <span class="sev high"><span class="en">High</span><span class="ar" lang="ar">عالي</span></span>
+      <span>
+        <h4><span class="en ">The backup saved image metadata but not the image bytes, with no checksums and no restore test.</span><span class="ar " lang="ar">النسخة الاحتياطية كانت بتحفظ ميتاداتا الصور من غير الصور نفسها، ومن غير checksums ومن غير تجربة استرجاع.</span></h4>
+        <span class="cat"><span class="en ">Backup integrity</span><span class="ar " lang="ar">سلامة النسخ الاحتياطي</span></span>
+      </span>
+      <span class="state partial"><span class="en">Partially verified</span><span class="ar" lang="ar">متحقق جزئيًا</span></span>
+    </summary>
+    <div class="body">
+      <dl class="row"><dt>Why it mattered<span class="ar" lang="ar"> / ليه مهم</span></dt><dd><span class="en ">A backup nobody has restored is a hope, not a backup.</span><span class="ar " lang="ar">نسخة محدش استرجعها أمل، مش نسخة احتياطية.</span></dd></dl>
+      <dl class="row"><dt>What it could cost<span class="ar" lang="ar"> / الأثر</span></dt><dd><span class="en ">After a loss, the images would not have come back.</span><span class="ar " lang="ar">بعد خسارة، الصور ماكانتش هترجع.</span></dd></dl>
+      <dl class="row"><dt>The change<span class="ar" lang="ar"> / الإصلاح</dt><dd><span class="en ">It now carries image bytes and thumbnails with checksums, and a restore path that fails loudly when interrupted.</span><span class="ar " lang="ar">بقت بتشيل بايتات الصور والصور المصغرة مع checksums، وطريق استرجاع بيفشل بصوت عالي لو اتقطع.</span></dd></dl>
+      <dl class="row"><dt>How it was tested<span class="ar" lang="ar"> / الاختبار</span></dt><dd><span class="en ">A full restore into a fresh local database passed nineteen checks, including a single altered byte being caught. Not restored in production.</span><span class="ar " lang="ar">استرجاع كامل في قاعدة محلية جديدة عدّى تسعتاشر فحص، منهم كشف بايت واحد متغيّر. ما اتسترجعش في الإنتاج.</span></dd></dl>
+    </div>
   </details></div>
     </div>
   </section>
@@ -978,7 +1173,7 @@
         <div>
           <div class="secnum">06 <span class="ar" lang="ar">/ سجل التحقق</span></div>
           <h2><span class="en ">Verification ledger</span><span class="ar " lang="ar">سجل التحقق</span></h2>
-          <a class="divelink back" href="#block-d0304"><span class="en">From the record: 4 Dec</span><span class="ar" lang="ar">من السجل: ٤ ديسمبر</span></a>
+          <a class="divelink back" href="#block-d05"><span class="en">From the record: 3 – 5 Dec</span><span class="ar" lang="ar">من السجل: ٣ – ٥ ديسمبر</span></a>
         </div>
         <p><span class="en ">Counts are the numbers reported by the runs themselves, not estimates. A test that was not run is listed as not run.</span><span class="ar " lang="ar">الأرقام دي أرقام التشغيلات نفسها، مش تقديرات. والاختبار اللي ما اتشغّلش مكتوب إنه ما اتشغّلش.</span></p>
       </div>
@@ -986,8 +1181,8 @@
         
   <div class="led pass">
     <h4>Passed<span class="ar" lang="ar"> / نجح</span></h4>
-    <div class="count">13</div>
-    <ul><li><span><span class="en ">Workflow isolation checker</span><span class="ar " lang="ar">فاحص عزل الـworkflows</span></span><em>ok</em></li><li><span><span class="en ">Isolation assertions</span><span class="ar " lang="ar">تأكيدات العزل</span></span><em>62/62</em></li><li><span><span class="en ">Environment-injection assertions</span><span class="ar " lang="ar">تأكيدات حقن البيئة</span></span><em>28/28</em></li><li><span><span class="en ">Token-boundary checks</span><span class="ar " lang="ar">فحوص حدود التوكن</span></span><em>17/17</em></li><li><span><span class="en ">Failure-path scenarios</span><span class="ar " lang="ar">سيناريوهات مسار الفشل</span></span><em>13/13</em></li><li><span><span class="en ">API comparison against the previous branch</span><span class="ar " lang="ar">مقارنة الـAPI بالفرع السابق</span></span><em>25/25</em></li><li><span><span class="en ">Concurrency scenarios</span><span class="ar " lang="ar">سيناريوهات التوازي</span></span><em>16/16</em></li><li><span><span class="en ">Browser tests, Arabic and English</span><span class="ar " lang="ar">اختبارات المتصفح، عربي وإنجليزي</span></span><em>13/13</em></li><li><span><span class="en ">Stale-catalogue and disabled-worker browser tests</span><span class="ar " lang="ar">اختبارات كتالوج قديم وWorker متوقف</span></span><em>10/10</em></li><li><span><span class="en ">Baked-media removal checks</span><span class="ar " lang="ar">فحوص إزالة تثبيت الميديا</span></span><em>22/22</em></li><li><span><span class="en ">Site verification of the built output</span><span class="ar " lang="ar">تحقق الموقع من البناء</span></span><em>566 files</em></li><li><span><span class="en ">Footer contrast after the fix</span><span class="ar " lang="ar">تباين الفوتر بعد الإصلاح</span></span><em>11.98:1</em></li><li><span><span class="en ">Controlled test deployment</span><span class="ar " lang="ar">نشرة اختبار متحكَّم فيها</span></span><em>1 run</em></li></ul>
+    <div class="count">21</div>
+    <ul><li><span><span class="en ">Workflow isolation checker</span><span class="ar " lang="ar">فاحص عزل الـworkflows</span></span><em>ok</em></li><li><span><span class="en ">Isolation assertions</span><span class="ar " lang="ar">تأكيدات العزل</span></span><em>62/62</em></li><li><span><span class="en ">Environment-injection assertions</span><span class="ar " lang="ar">تأكيدات حقن البيئة</span></span><em>28/28</em></li><li><span><span class="en ">Token-boundary checks</span><span class="ar " lang="ar">فحوص حدود التوكن</span></span><em>17/17</em></li><li><span><span class="en ">Failure-path scenarios</span><span class="ar " lang="ar">سيناريوهات مسار الفشل</span></span><em>13/13</em></li><li><span><span class="en ">API comparison against the previous branch</span><span class="ar " lang="ar">مقارنة الـAPI بالفرع السابق</span></span><em>25/25</em></li><li><span><span class="en ">Concurrency scenarios</span><span class="ar " lang="ar">سيناريوهات التوازي</span></span><em>16/16</em></li><li><span><span class="en ">Browser tests, Arabic and English</span><span class="ar " lang="ar">اختبارات المتصفح، عربي وإنجليزي</span></span><em>13/13</em></li><li><span><span class="en ">Stale-catalogue and disabled-worker browser tests</span><span class="ar " lang="ar">اختبارات كتالوج قديم وWorker متوقف</span></span><em>10/10</em></li><li><span><span class="en ">Baked-media removal checks</span><span class="ar " lang="ar">فحوص إزالة تثبيت الميديا</span></span><em>22/22</em></li><li><span><span class="en ">Site verification of the built output</span><span class="ar " lang="ar">تحقق الموقع من البناء</span></span><em>566 files</em></li><li><span><span class="en ">Footer contrast after the fix</span><span class="ar " lang="ar">تباين الفوتر بعد الإصلاح</span></span><em>11.98:1</em></li><li><span><span class="en ">Controlled test deployment</span><span class="ar " lang="ar">نشرة اختبار متحكَّم فيها</span></span><em>1 run</em></li><li><span><span class="en ">Unit checks (5 Dec)</span><span class="ar " lang="ar">فحوص وحدة (٥ ديسمبر)</span></span><em>19</em></li><li><span><span class="en ">End-to-end checks over HTTP</span><span class="ar " lang="ar">فحوص شاملة عبر HTTP</span></span><em>10</em></li><li><span><span class="en ">Pricing differential test, random carts</span><span class="ar " lang="ar">اختبار مقارنة التسعير، سلال عشوائية</span></span><em>300 carts</em></li><li><span><span class="en ">Restore into a fresh local database</span><span class="ar " lang="ar">استرجاع في قاعدة محلية جديدة</span></span><em>19/19</em></li><li><span><span class="en ">Two-step verification scenarios, real browser</span><span class="ar " lang="ar">سيناريوهات التحقق بخطوتين، متصفح حقيقي</span></span><em>18</em></li><li><span><span class="en ">Admin browser checks, two languages, two sizes</span><span class="ar " lang="ar">فحوص متصفح الأدمن، لغتين، مقاسين</span></span><em>10</em></li><li><span><span class="en ">Content-policy violations (report-only), seven page types</span><span class="ar " lang="ar">مخالفات سياسة المحتوى (تقارير بس)، سبعة أنواع صفحات</span></span><em>0</em></li><li><span><span class="en ">Commits scanned for leaked secrets</span><span class="ar " lang="ar">commits اتفحصت بحثًا عن أسرار</span></span><em>176, none found</em></li></ul>
   </div>
         
   <div class="led fail">
@@ -998,8 +1193,8 @@
         
   <div class="led notrun">
     <h4>Not run<span class="ar" lang="ar"> / ما اتعملش</span></h4>
-    <div class="count">6</div>
-    <ul><li><span><span class="en ">Production deployment</span><span class="ar " lang="ar">النشر للإنتاج</span></span></li><li><span><span class="en ">Production rollback</span><span class="ar " lang="ar">الرجوع الإنتاجي</span></span></li><li><span><span class="en ">Backup restore</span><span class="ar " lang="ar">استرجاع نسخة احتياطية</span></span></li><li><span><span class="en ">Service worker against a real catalogue</span><span class="ar " lang="ar">service worker مع كتالوج حقيقي</span></span></li><li><span><span class="en ">Remote state of the repository</span><span class="ar " lang="ar">حالة الريبو على الريموت</span></span></li><li><span><span class="en ">Push notifications on a real device</span><span class="ar " lang="ar">إشعارات على جهاز حقيقي</span></span></li></ul>
+    <div class="count">8</div>
+    <ul><li><span><span class="en ">Production deployment</span><span class="ar " lang="ar">النشر للإنتاج</span></span></li><li><span><span class="en ">Production rollback</span><span class="ar " lang="ar">الرجوع الإنتاجي</span></span></li><li><span><span class="en ">Backup restore</span><span class="ar " lang="ar">استرجاع نسخة احتياطية</span></span></li><li><span><span class="en ">Service worker against a real catalogue</span><span class="ar " lang="ar">service worker مع كتالوج حقيقي</span></span></li><li><span><span class="en ">Remote state of the repository</span><span class="ar " lang="ar">حالة الريبو على الريموت</span></span></li><li><span><span class="en ">Push notifications on a real device</span><span class="ar " lang="ar">إشعارات على جهاز حقيقي</span></span></li><li><span><span class="en ">Deployment of the 5 Dec fixes</span><span class="ar " lang="ar">نشر إصلاحات ٥ ديسمبر</span></span></li><li><span><span class="en ">Restore of a backup in production</span><span class="ar " lang="ar">استرجاع نسخة في الإنتاج</span></span></li></ul>
   </div>
       </div>
     </div>
@@ -1011,7 +1206,7 @@
         <div>
           <div class="secnum">07 <span class="ar" lang="ar">/ الحالة</span></div>
           <h2><span class="en ">Where I am now, and what I am aiming at</span><span class="ar " lang="ar">أنا فين دلوقتي، ورايح على إيه</span></h2>
-          <span class="phase-date" style="display:inline-block;margin-top:8px"><span class="en ">4 Dec, 23:00</span><span class="ar " lang="ar">٤ ديسمبر، ٢٣:٠٠</span></span>
+          <span class="phase-date" style="display:inline-block;margin-top:8px"><span class="en ">5 Dec, afternoon</span><span class="ar " lang="ar">٥ ديسمبر، بعد الظهر</span></span>
         </div>
         <p><span class="en ">The last thing on the page, and the only part of it that will be out of date tomorrow.</span><span class="ar " lang="ar">آخر حاجة في الصفحة، والجزء الوحيد اللي هيكون قديم بكرة.</span></p>
       </div>
@@ -1019,22 +1214,22 @@
         <div class="entries" style="margin:0">
       <div class="entry" data-kind="verified">
         <span class="kind"><span class="en">Verified</span><span class="ar" lang="ar">متحقق</span></span>
-        <h4><span class="en ">Merged, not released</span><span class="ar " lang="ar">مندمج، مش منشور</span></h4>
-        <p><span class="en ">The hardening branch was fast-forward merged to the main branch, and the publish workflow no longer deploys on push. Nothing reaches production until someone runs the deployment by hand.</span><span class="ar " lang="ar">فرع التقوية اندمج fast-forward على الفرع الرئيسي، وworkflow النشر مابقاش ينشر مع أي push. مفيش حاجة بتوصل للإنتاج لحد ما حد يشغّل النشر بإيده.</span></p>
-      </div>
-      <div class="entry" data-kind="notrun">
-        <span class="kind"><span class="en">Not run</span><span class="ar" lang="ar">ما اتعملش</span></span>
-        <h4><span class="en ">The four production unknowns</span><span class="ar " lang="ar">المجهول الأربعة في الإنتاج</span></h4>
-        <p><span class="en ">No production deployment, no production rollback, no backup restore drill, and no test of the service worker against a real catalogue. I write each one down as not run rather than assume it works.</span><span class="ar " lang="ar">مفيش نشر إنتاج، ولا رجوع إنتاجي متجرب، ولا تجربة استرجاع نسخة، ولا اختبار للـservice worker مع كتالوج حقيقي. بكتب كل واحدة كـ«ما اتجربتش» بدل ما أفترض إنها شغالة.</span></p>
+        <h4><span class="en ">Local and tested, nothing deployed</span><span class="ar " lang="ar">محلي ومتختبر، ومفيش حاجة اتنشرت</span></h4>
+        <p><span class="en ">Everything from today is on my machine and tested there. Nothing is committed and nothing is deployed.</span><span class="ar " lang="ar">كل اللي حصل النهارده على جهازي ومتختبر هناك. مفيش commit ومفيش نشر.</span></p>
       </div>
       <div class="entry" data-kind="decision">
         <span class="kind"><span class="en">Decision</span><span class="ar" lang="ar">قرار</span></span>
-        <h4><span class="en ">Waiting on me</span><span class="ar " lang="ar">مستني قرار مني</span></h4>
-        <p><span class="en ">A GitHub plan check before environments can hold the production secret, a least-privilege token to replace the broad one, the first database migration, enabling coupons on the first production publish, and a restore drill. None of these has been done, and none of them is mine to skip.</span><span class="ar " lang="ar">فحص خطة GitHub قبل ما الـenvironments تقدر تشيل سر الإنتاج، وتوكن بأقل صلاحية بدل الواسع، وأول migration على القاعدة، وتفعيل الكوبونات مع أول نشر إنتاجي، وتجربة استرجاع. ولا واحدة من دول اتعملت، وولا واحدة فيهم هتتعدى.</span></p>
+        <h4><span class="en ">Four production steps waiting on me</span><span class="ar " lang="ar">أربع خطوات إنتاج مستنياني</span></h4>
+        <p><span class="en ">The four production steps are waiting on my decision. None has been taken.</span><span class="ar " lang="ar">أربع خطوات الإنتاج مستنيين قراري. ولا واحدة اتاخدت.</span></p>
+      </div>
+      <div class="entry" data-kind="notrun">
+        <span class="kind"><span class="en">Not run</span><span class="ar" lang="ar">ما اتعملش</span></span>
+        <h4><span class="en ">Not run in production</span><span class="ar " lang="ar">ما اتجربش في الإنتاج</span></h4>
+        <p><span class="en ">No deployment of these fixes, no production rollback, and no backup restore in production. Each is written as not run.</span><span class="ar " lang="ar">مفيش نشر للإصلاحات دي، ولا رجوع إنتاجي، ولا استرجاع نسخة في الإنتاج. كل واحدة مكتوبة إنها ما اتجربتش.</span></p>
       </div></div>
         <div>
-          <div class="note goal"><h4><span class="en ">What I am aiming at</span><span class="ar " lang="ar">أنا رايح على إيه</span></h4><p><span class="en ">What I am aiming at: a store that opens with a real catalogue, survives a social launch on the free tier, and takes orders without me counting anything by hand. The next stage is the plan I set out on 3 December: an orders table with invoice numbers, the three sites on separate Workers, an Excel export of the records, a fixed WhatsApp order message, and an independent security review before anything moves to production.</span><span class="ar " lang="ar">أنا رايح على إيه: متجر يفتح بكتالوج حقيقي، ويستحمل نشرة سوشيال على الباقة المجانية، وياخد طلبات من غير ما أعدّ حاجة بإيدي. المرحلة الجاية هي الخطة اللي حطيتها في ٣ ديسمبر: جدول أوردرات بأرقام فواتير، والمواقع التلاتة على Workers منفصلة، وتصدير Excel للسجلات، ورسالة أوردر واتساب ثابتة الشكل، ومراجعة أمنية مستقلة قبل أي نقل للإنتاج.</span></p></div>
-          <div class="note" style="margin-top:18px"><h4><span class="en ">How I kept this record</span><span class="ar " lang="ar">إزاي حفظت السجل ده</span></h4><p><span class="en ">I put this together on 4 Dec 2026 from the build reports, the audit reports, the repository history and the deployment logs. Every statement is marked: verified, inferred, or not run. Nothing here was written to make my record look better than the evidence.</span><span class="ar " lang="ar">جمعت ده في ٤ ديسمبر ٢٠٢٦ من تقارير البناء وتقارير التدقيق وتاريخ الريبو وسجلات النشر. كل عبارة محدّدة: متحققة، أو مستنتجة، أو ما اتجربتش. مفيش حاجة هنا اتكتبت تجمّل سجلي أكتر من الدليل.</span></p></div>
+          <div class="note goal"><h4><span class="en ">What I am aiming at</span><span class="ar " lang="ar">أنا رايح على إيه</span></h4><p><span class="en ">What I am aiming at: a store that opens with a real catalogue, survives a social launch on the free tier, and takes orders without me counting anything by hand. The next stage is the plan I set out on 3 December: an orders table with invoice numbers, the three sites on separate Workers, an Excel export of the records, a fixed WhatsApp order message, and an independent security review before anything moves to production. Before any of it moves to production, the four production steps that wait on me still have to be decided, and the fixes from 5 December have to be deployed and checked there, which has not happened.</span><span class="ar " lang="ar">أنا رايح على إيه: متجر يفتح بكتالوج حقيقي، ويستحمل نشرة سوشيال على الباقة المجانية، وياخد طلبات من غير ما أعدّ حاجة بإيدي. المرحلة الجاية هي الخطة اللي حطيتها في ٣ ديسمبر: جدول أوردرات بأرقام فواتير، والمواقع التلاتة على Workers منفصلة، وتصدير Excel للسجلات، ورسالة أوردر واتساب ثابتة الشكل، ومراجعة أمنية مستقلة قبل أي نقل للإنتاج. وقبل ما أي حاجة تتحرك للإنتاج، لسه لازم أقرر أربع خطوات الإنتاج المستنياني، وإصلاحات ٥ ديسمبر لازم تتنشر وتتفحص هناك، وده ما حصلش.</span></p></div>
+          <div class="note" style="margin-top:18px"><h4><span class="en ">How I kept this record</span><span class="ar " lang="ar">إزاي حفظت السجل ده</span></h4><p><span class="en ">I put this together on 4 Dec 2026 and added 5 Dec the next afternoon, from the build reports, the audit reports, the repository history and the deployment logs. Every statement is marked: verified, inferred, or not run. Nothing here was written to make my record look better than the evidence.</span><span class="ar " lang="ar">جمعت ده في ٤ ديسمبر ٢٠٢٦ وضفت ٥ ديسمبر تاني يوم بعد الظهر، من تقارير البناء وتقارير التدقيق وتاريخ الريبو وسجلات النشر. كل عبارة محدّدة: متحققة، أو مستنتجة، أو ما اتجربتش. مفيش حاجة هنا اتكتبت تجمّل سجلي أكتر من الدليل.</span></p></div>
           <div class="note" style="margin-top:18px"><h4><span class="en ">Reading the labels</span><span class="ar " lang="ar">قراءة العلامات</span></h4>
             <p><span class="en ">On a request: verified means a test, a screenshot or a measurement exists. Shipped, unchecked means it went live and no check was recorded. Record unclear means my notes do not establish what happened. In the plan means I asked and the work is not built. On a finding: verified means it was measured or reproduced, partially verified means the mechanism was proven but the live behaviour was not, awaiting verification means the work is recorded and the check has not happened. Not run means exactly that.</span><span class="ar " lang="ar">على أي طلب: متحقق معناها فيه اختبار أو سكرين شوت أو قياس. اتنفّذ ومش متحقق معناها نزل وما اتسجّلش فحص. السجل مش واضح معناها ملاحظاتي ما بتثبتش اللي حصل. في الخطة معناها طلبت والتنفيذ ما اتبناش. وعلى أي ملاحظة: متحقق معناها اتقاس أو اتعاد إنتاجه، متحقق جزئيًا معناها الآلية اتثبتت بس السلوك الحي ما اتقاسش، مستني تحقق معناها الشغل مسجّل والفحص ماحصلش. ما اتعملش معناها ما اتعملش بالحرف.</span></p>
           </div>
@@ -1045,7 +1240,7 @@
 </main>
 
 <footer>
-  <span>MOVA build record <span class="dot">/</span> 21 Nov – 4 Dec 2026</span>
+  <span>MOVA build record <span class="dot">/</span> 21 Nov – 5 Dec 2026</span>
   <span><span class="en ">My own record. Not the store, not affiliated with it.</span><span class="ar " lang="ar">سجلي أنا. مش المتجر، ومش تابع له.</span></span>
 </footer>
 
